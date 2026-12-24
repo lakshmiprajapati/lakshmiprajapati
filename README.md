@@ -56,22 +56,10 @@
 
 ---
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lakshmiprajapati&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshmiprajapati&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
 ### 🤝 Connect With Me
 
 - **GitHub:** [lakshmiprajapati](https://github.com/lakshmiprajapati)
-- **LinkedIn:** [Add your LinkedIn URL]
+- **LinkedIn:** [https://www.linkedin.com/in/lakshmiprajapati/]
 
 ---
 
